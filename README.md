@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Rayenekdr
+- 👋 Hi, I’m dr. Rayene KADRI 
 - 👀 I’m interested in computational chemistry and computer-aided drug-design
 - 🌱 I’m currently learning more about in-silico investigations
 - 💞️ I’m looking to collaborate on computational chemistry and drug-design 
